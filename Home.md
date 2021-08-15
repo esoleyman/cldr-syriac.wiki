@@ -1,2 +1,2 @@
 - [[Style Guide]]
-  - [[Style-Guide#-u070f-syriac-abbreviation-mark-sam]]
+  - [SAM](https://github.com/esoleyman/cldr-syriac/wiki/Style-Guide#-u070f-syriac-abbreviation-mark-sam)
