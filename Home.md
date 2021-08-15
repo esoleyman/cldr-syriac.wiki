@@ -1,2 +1,4 @@
 - [[Style Guide]]
   - [SAM](https://github.com/esoleyman/cldr-syriac/wiki/Style-Guide#-u070f-syriac-abbreviation-mark-sam)
+  - [Currency](https://github.com/esoleyman/cldr-syriac/wiki/Style-Guide/_edit#currency-format-and-symbol)
+  - [Date/Time](https://github.com/esoleyman/cldr-syriac/wiki/Style-Guide/_edit#datetime-format)
