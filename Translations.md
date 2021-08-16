@@ -22,3 +22,19 @@
    - Millisecond(s)
    - Microsecond(s)
    - Nanosecond(s)
+   - Part of a second
+     * ܬܠܝܼܬ̣ܵܝܬܵܐ ܬܠܝܬ̣ܝܬܐ
+
+2. Graphics
+   - Pixel
+     * ܦܩܣܠ
+   - Pixel per centimeter
+     * ܦܩܣܠ ܒ
+   - Pixel per inch
+     * ܦܩܣܠ ܒ
+
+3. Length
+   - Earth radius
+     * 
+   - Kilometer
+     * 
