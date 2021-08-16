@@ -38,28 +38,48 @@ The currency sign ¤ is a character used to denote an unspecified currency.
 
 ### Date/time format
 
-I believe it behooves us to follow the [CLDR Arabic Number Formatting Patterns](https://st.unicode.org/cldr-apps/v#/ar/Number_Formatting_Patterns/) 
+I believe it best for us to follow the [CLDR Arabic Number Formatting Patterns](https://st.unicode.org/cldr-apps/v#/ar/Number_Formatting_Patterns/) 
 
-**Date**
+1. **Date**
+   1. Standard
+      - Full: EEEE، d MMMM y
+ 
+        ܚܕܒܫܒܐ، 5 ܐܝܠܘܠ 1999
 
-Full: EEEE، d MMMM y
+      - Long: d MMMM y
 
-Long: d MMMM y
+        5 ܐܝܠܘܠ 1999 
 
-Medium: dd‏/MM‏/y
+      - Medium: dd‏/MM‏/y
 
-Short: d‏/M‏/y
+        5 ܐܝܠܘܠ 1999
 
-**Time**
+      - Short: d‏/M‏/y
 
-Full: h:mm:ss a zzzz
+        1999-09-05
 
-Long: h:mm:ss a z
+   2. Day Period
 
-Medium: h:mm:ss a
+      - AM: ܩܛ ܩ (ܒܬܪ ܛܗܪܐ) 
+      - PM: ܒܛ ܒ (ܩܕ݇ܡ ܛܗܪܢ)
 
-Short: h:mm a
+2. **Time**
 
+      - Full: h:mm:ss a zzzz
+
+        1:25:59 ܒܛ Eastern Standard Time
+
+      - Long: h:mm:ss a z
+
+        1:25:59 ܒܛ EST
+
+      - Medium: h:mm:ss a
+
+        1:25:59 ܒܛ
+
+      - Short: h:mm a
+
+        1:25 ܒܛ
 
 ***
 
@@ -68,14 +88,38 @@ Short: h:mm a
 
 We should follow the latin numbering system but should NOT follow the Arabic-Indic digit patterns.
 
+1. Numbers
+   1. Standard 
 
-standard-decimal: #,##0.###
+      - standard-decimal: #,##0.###
 
-standard-currency: ¤ #,##0.00
+      - standard-currency: ¤ #,##0.00
 
-standard-percent: #,##0%
+      - standard-percent: #,##0%
 
-standard-scientific: #E0
+      - standard-scientific: #E0
 
-accounting-currency: ¤#,##0.00;(¤#,##0.00)
+      - accounting-currency: ¤#,##0.00;(¤#,##0.00)
 
+   2. Currency Patterns
+
+      - One: {0} {1}, e.g. 1.00 USD, 1 USD
+
+      - Other: {0} {1}, e.g. 1.23 USD, 0.00 USD
+
+   3. Patterns
+
+      - approximately: ~{0}      
+      - atLeast: ≥{0}
+      - atMost: ≤{0}
+      - range: {0}–{1}
+
+   4. Cardinal Numbers
+
+      - Hundred:  ܡܐܐ ܡܵܐܐ 
+      - Thousand: ܐܠܦܐ ܐܲܠܦܵܐ
+      - Ten thousand: ܪܒܘܬܐ ܪܸܒܘܼܬܵܐ
+      - Million: ܡܠܝܘܢ ܡܸܠܝܘܿܢ
+      - Billion: ܒܠܝܘܢ ܒܸܠܝܘܿܢ
+      - Trillion: ܬܪܠܝܘܢ ܬܪܹܠܝܘܿܢ
+      - Quadrillion: ܡܠܝܪܕ ܡܸܠܝܵܪܕ
