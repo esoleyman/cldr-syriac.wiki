@@ -38,6 +38,44 @@ The currency sign ¤ is a character used to denote an unspecified currency.
 
 ### Date/time format
 
-I believe it behooves us to follow the [CLDR Arabic Number Formatting Patterns](https://st.unicode.org/cldr-apps/v#/ar/Number_Formatting_Patterns/)
+I believe it behooves us to follow the [CLDR Arabic Number Formatting Patterns](https://st.unicode.org/cldr-apps/v#/ar/Number_Formatting_Patterns/) 
 
+**Date**
+
+Full: EEEE، d MMMM y
+
+Long: d MMMM y
+
+Medium: dd‏/MM‏/y
+
+Short: d‏/M‏/y
+
+**Time**
+
+Full: h:mm:ss a zzzz
+
+Long: h:mm:ss a z
+
+Medium: h:mm:ss a
+
+Short: h:mm a
+
+
+***
+
+
+### Numbering
+
+We should follow the latin numbering system but should NOT follow the Arabic-Indic digit patterns.
+
+
+standard-decimal: #,##0.###
+
+standard-currency: ¤ #,##0.00
+
+standard-percent: #,##0%
+
+standard-scientific: #E0
+
+accounting-currency: ¤#,##0.00;(¤#,##0.00)
 
