@@ -35,6 +35,82 @@
 
 3. Length
    - Earth radius
-     * 
+     * ܓܒܐ ܕܓܝܓܠ ܕܐܪܥܐ ܐܘ ܥܘܒܐ ܦܫܝܬܐ ܕܐܪܥܐ؟
    - Kilometer
+     * ܩܝܠܘ ܡܝܬܪ
+   - Meter
+     * ܡܝܬܪ
+   - Decimeter
+     * ܕܣܝ ܡܝܬܪ
+   - Centimeter
+     * ܣܢܬܝ ܡܝܬܪ
+   - Millimeter
+     * ܡܝܠܝ ܡܝܬܪ
+   - Micrometer
+     * ܡܝܟܪܘ ܡܝܬܪ
+   - Nanometer
+     * ܢܢܘ ܡܝܬܪ
+   - Picometer
+     * ܦܝܩܘ ܡܝܬܪ
+   - Miles
      * 
+   - Yards
+     *
+   - Feet
+     *
+   - Inches
+     *
+   - Parsecs
+     *
+   - Light years
+     *
+   - Astronomical units
+     *
+   - Furlongs
+     *
+   - Fathoms
+     *
+   - Nautical miles
+     *
+   - Miles-scandinavian
+     *
+   - Points
+     * ܡܘܩܙܐ ܐܘ ܛܦܐ ܐܘ ܢܘܩܕܐ
+   - Solar radii
+     * ܓܒܐ ܕܓܝܓܠ ܫܡܫܝܐ ܐܘ ܥܘܒܐ ܦܫܝܬܐ ܫܡܫܝܐ؟
+
+4. Area
+   - 
+     *
+
+5. Volume
+   - 
+     *
+
+6. Speed and acceleration
+   - 
+     *
+
+7. Mass and weight
+   - 
+     *
+
+8. Energy and power
+   - 
+     *
+
+9. Electrical and frequency
+   - 
+     *
+
+10. Weather
+   - 
+     *
+
+11. Digital
+   - 
+     *
+
+12. Other units
+   - 
+     *
