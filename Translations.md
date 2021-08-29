@@ -20,10 +20,13 @@
    - Second(s)
      * ܪܦܦܐ ܪܦ̈ܦܐ
    - Millisecond(s)
+     * ܡܝܠܝ ܪܦܦܐ
    - Microsecond(s)
+     * ܡܝܟܪܘ ܪܦܦܐ
    - Nanosecond(s)
+     * ܢܢܘ ܪܦܦܐ
    - Part of a second
-     * ܬܠܝܼܬ̣ܵܝܬܵܐ ܬܠܝܬ̣ܝܬܐ
+     * ܬܠܝܬ̣ܝܬܐ
 
 2. Graphics
    - Pixel
@@ -53,64 +56,344 @@
    - Picometer
      * ܦܝܩܘ ܡܝܬܪ
    - Miles
-     * 
+     * ܡܝ̈ܠܐ
    - Yards
-     *
+     * ܛܘܚܐ ܐܘ ܝܪܕ
    - Feet
-     *
+     * ܐܩܠܐ
    - Inches
-     *
+     * ܥܢܟ
    - Parsecs
-     *
+     * ܦܪܣܚܐ ܟܘܟ݂ܒ݂ܘ݇ܦܢܝܐ
    - Light years
-     *
+     * ܫܢ̈ܐ ܒܗܪܢܝܐ
    - Astronomical units
-     *
+     * ܡܢ̈ܬܐ ܟܘܟ݂ܒ݂ܘ݇ܦܢܝܐ ܐܘ ܦܘܣܩܢܐ ܟܘܟ݂ܒ݂ܘ݇ܦܢܝܐ 
    - Furlongs
-     *
+     * ܦܘܪܠܢܓ
    - Fathoms
-     *
+     * ܩܘܡܐ
    - Nautical miles
-     *
+     * ܡܝ̈ܠܐ ܣܦܢܝܐ 
    - Miles-scandinavian
-     *
+     * ܡܝ̈ܠܐ ܐܣܟܢܕܝܢܦܝܝܐ 
    - Points
      * ܡܘܩܙܐ ܐܘ ܛܦܐ ܐܘ ܢܘܩܕܐ
    - Solar radii
      * ܓܒܐ ܕܓܝܓܠ ܫܡܫܝܐ ܐܘ ܥܘܒܐ ܦܫܝܬܐ ܫܡܫܝܐ؟
 
 4. Area
-   - 
+   - Square kilometers
+     *
+   - Hectares
+     *
+   - Square meters
+     *
+   - Square centimeters
+     *
+   - Square miles
+     *
+   - Acres
+     *
+   - Square yards
+     *
+   - Square feet
+     *
+   - Square inches
+     *
+   - Dunams
      *
 
 5. Volume
-   - 
+   - Cubic kilometers
+     *
+   - Cubic meters
+     *
+   - Cubic centimeters
+     *
+   - Cubic miles
+     *
+   - Cubic yards
+     *
+   - Cubic feet
+     *
+   - Cubic inches
+     *
+   - Megaliters
+     *
+   - Hectoliters
+     *
+   - Liters
+     *
+   - Deciliters
+     *
+   - Centiliters
+     *
+   - Milliliters
+     *
+   - Metric pints
+     *
+   - Metric cups
+     *
+   - Acre-feet
+     *
+   - Bushels
+     *
+   - Gallons
+     *
+   - Imperial gallons
+     *
+   - Quarts
+     *
+   - Pints
+     *
+   - Cups
+     *
+   - Fluid ounces
+     *
+   - Imperial fluid ounces
+     *
+   - Tablespoons
+     *
+   - Teaspoons
+     *
+   - Barrels
+     *
+   - Dessert spoons
+     *
+   - Imperial dessert spoons
+     *
+   - Drops
+     *
+   - Drams
+     *
+   - Jiggers
+     *
+   - Pinches
+     *
+   - Imperial quarts
      *
 
 6. Speed and acceleration
-   - 
+   - G-force
+     *
+   - Meters per second squared
+     *
+   - Kilometers per hour
+     *
+   - Meters per second
+     *
+   - Miles per hour
+     *
+   - Knots
      *
 
 7. Mass and weight
-   - 
+   - Metric tons
+     *
+   - Kilograms
+     *
+   - Grams
+     *
+   - Milligrams
+     *
+   - Micrograms
+     *
+   - Tons
+     *
+   - Stones
+     *
+   - Pounds
+     *
+   - Ounces
+     *
+   - Troy ounces
+     *
+   - Carats
+     *
+   - Daltons
+     *
+   - Earth masses
+     *
+   - Solar masses
+     *
+   - Grains
      *
 
 8. Energy and power
-   - 
+   - Kilocalories
+     *
+   - calories
+     *
+   - Calories
+     *
+   - Kilojoules
+     *
+   - Joules
+     *
+   - Kilowatt-hours
+     *
+   - Electronvolts
+     *
+   - British thermal units
+     *
+   - US therms
+     *
+   - Gigawatts
+     *
+   - Megawatts
+     *
+   - Kilowatts
+     *
+   - Watts
+     *
+   - Milliwatts
+     *
+   - Horsepower
      *
 
 9. Electrical and frequency
-   - 
+   - Amperes
+     *
+   - Milliamperes
+     *
+   - Ohms
+     *
+   - Volts
+     *
+   - Gigahertz
+     *
+   - Megahertz
+     *
+   - Kilohertz
+     *
+   - Hertz
      *
 
+
 10. Weather
-   - 
+   - Millimeters of mercury
+     *
+   - Pounds-force per square inch
+     *
+   - Inches of mercury
+     *
+   - Bars
+     *
+   - Millibars
+     *
+   - Atmospheres
+     *
+   - Pascals
+     *
+   - Hectopascals
+     *
+   - Kilopascals
+     *
+   - Megapascals
+     *
+   - Degrees Celsius
+     *
+   - Degrees Fahrenheit
+     *
+   - Kelvins
      *
 
 11. Digital
+   - Petabytes
+     *
+   - Terabytes
+     *
+   - Terabits
+     *
+   - Gigabytes
+     *
+   - Gigabits
+     *
+   - Megabytes
+     *
+   - Megabits
+     *
+   - Kilobytes
+     *
+   - Kilobits
+     *
+   - Bytes
+     *
+   - Bits
+     *
+
+12. Coordinates
+   - North
+     * ܓܪܒܝܐ
+   - South
+     * ܬܝܡܢܐ
+   - West
+     * ܡܥܪܒܐ
+   - East
+     * ܡܕܢܚܐ
+   - Cardinal direction
+     *
+   - Direction
+     * 
+
+13. Other units
+   - Revolutions
+     *
+   - Radians
+     *
+   - Degrees
+     *
+   - Arcminutes
+     *
+   - Arcseconds
+     *
+   - Karats
+     *
+   - Milligrams per deciliter
+     *
+   - Millimoles per liter
+     *
+   - Items
+     *
+   - Parts per million
+     *
+   - Percent
+     *
+   - Permille
+     *
+   - Permyriad
+     *
+   - Moles
+     *
+   - Liter per kilometer
+     *
+   - Liters per 100 kilmeters
+     *
+   - Miles per gallon
+     *
+   - Miles per imperial gallon
+     *
+   - Pounds of force
+     *
+   - Newtons
+     *
+   - Kilowatt-hours per 100 kilometers
+     *
+   - Lux
+     *
+   - Candela
+     *
+   - Lumen
+     *
+   - Solar luminosities
+     *
+   - Pound-force-feet
+     *
+   - Newton-meters
+     *
+14. Compound units
    - 
      *
 
-12. Other units
-   - 
-     *
+15. 
