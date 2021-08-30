@@ -30,31 +30,31 @@
 
 2. Graphics
    - Pixel
-     * ܦܩܣܠ
+     * ܦܝܟܣܠ
    - Pixel per centimeter
-     * ܦܩܣܠ ܒ
+     * ܦܝܟܣܠ ܒܣܢܬܝܡܝܬܪܐ
    - Pixel per inch
-     * ܦܩܣܠ ܒ
+     * ܦܝܟܣܠ ܒܐܢܟ
 
 3. Length
    - Earth radius
      * ܓܒܐ ܕܓܝܓܠ ܕܐܪܥܐ ܐܘ ܥܘܒܐ ܦܫܝܬܐ ܕܐܪܥܐ؟
    - Kilometer
-     * ܩܝܠܘ ܡܝܬܪ
+     * ܟܝܠܘܡܝܬܪܐ
    - Meter
-     * ܡܝܬܪ
+     * ܡܝܬܪܐ
    - Decimeter
-     * ܕܣܝ ܡܝܬܪ
+     * ܕܝܣܝܡܝܬܪܐ
    - Centimeter
-     * ܣܢܬܝ ܡܝܬܪ
+     * ܣܢܬܝܡܝܬܪܐ
    - Millimeter
-     * ܡܝܠܝ ܡܝܬܪ
+     * ܡܝܠܝܡܝܬܪܐ
    - Micrometer
-     * ܡܝܟܪܘ ܡܝܬܪ
+     * ܡܝܟܪܘܡܝܬܪܐ
    - Nanometer
-     * ܢܢܘ ܡܝܬܪ
+     * ܢܐܢܘܡܝܬܪܐ
    - Picometer
-     * ܦܝܩܘ ܡܝܬܪ
+     * ܦܝܟܘܡܝܬܪܐ
    - Miles
      * ܡܝ̈ܠܐ
    - Yards
@@ -66,9 +66,9 @@
    - Parsecs
      * ܦܪܣܚܐ ܟܘܟ݂ܒ݂ܘ݇ܦܢܝܐ
    - Light years
-     * ܫܢ̈ܐ ܒܗܪܢܝܐ
+     * ܫ̈ܢܐ ܒܗܪ̈ܢܝܐ
    - Astronomical units
-     * ܡܢ̈ܬܐ ܟܘܟ݂ܒ݂ܘ݇ܦܢܝܐ ܐܘ ܦܘܣܩܢܐ ܟܘܟ݂ܒ݂ܘ݇ܦܢܝܐ 
+     * ܡܫܘܚܬܐ ܪܩܝܥܝܬܐ (may need another for unit)
    - Furlongs
      * ܦܘܪܠܢܓ
    - Fathoms
@@ -76,9 +76,9 @@
    - Nautical miles
      * ܡܝ̈ܠܐ ܣܦܢܝܐ 
    - Miles-scandinavian
-     * ܡܝ̈ܠܐ ܐܣܟܢܕܝܢܦܝܝܐ 
+     * ܡܝ̈ܠܐ ܣܟܢܕܢܒܝܝ̈ܐ 
    - Points
-     * ܡܘܩܙܐ ܐܘ ܛܦܐ ܐܘ ܢܘܩܕܐ
+     * ܢܘܩܙ̈ܐ
    - Solar radii
      * ܓܒܐ ܕܓܝܓܠ ܫܡܫܝܐ ܐܘ ܥܘܒܐ ܦܫܝܬܐ ܫܡܫܝܐ؟
 
