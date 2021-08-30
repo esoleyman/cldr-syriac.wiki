@@ -12,7 +12,7 @@
    - Week(s)
      * ܫܒܬܐ ܫܒ̈ܬܐ
    - Day(s)
-     * ܝܘܡܐ ܝܘܡܢ̈ܐ
+     * ܝܘܡܐ ܝܘ̈ܡܬܐ
    - Hour(s)
      * ܫܥܬ݂ܐ ܫܥ̈ܐ
    - Minute(s)
@@ -64,17 +64,17 @@
    - Inches
      * ܐܢܟ
    - Parsecs
-     * ܦܪܣܚܐ ܟܘܟ݂ܒ݂ܘ݇ܦܢܝܐ
+     * ܦܪܣܚܐ
    - Light years
      * ܫ̈ܢܐ ܒܗܪ̈ܢܝܐ
    - Astronomical units
-     * ܡܫܘܚܬܐ ܪܩܝܥܝܬܐ (may need another for unit)
+     * ܡܫܘܚܬܐ ܪܩܝܥܝܬܐ (may need another word for unit separate from ܡܫܘܚܬܐ)
    - Furlongs
      * ܦܘܪܠܢܓ
    - Fathoms
      * ܩܘܡܐ
    - Nautical miles
-     * ܡܝ̈ܠܐ ܣܦܢܝܐ 
+     * ܡܝ̈ܠܐ ܝܡܝ̈ܐ 
    - Miles-scandinavian
      * ܡܝ̈ܠܐ ܣܟܢܕܢܒܝܝ̈ܐ 
    - Points
@@ -94,7 +94,7 @@
    - Square miles
      *
    - Acres
-     *
+     * ܐܫܟܪ̈ܬܐ
    - Square yards
      *
    - Square feet
@@ -102,7 +102,7 @@
    - Square inches
      *
    - Dunams
-     *
+     * 
 
 5. Volume
    - Cubic kilometers
