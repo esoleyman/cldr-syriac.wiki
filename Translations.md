@@ -6,19 +6,19 @@
    - Century(ies)
      * ܕܪܐ ܕܪ̈ܐ  
    - Year(s)
-     * ܫܢܐ ܫܢ̈ܐ
+     * ܫܢ̄ܬܐ ܫ̈ܢܐ
    - Month(s)
      * ܝܪܚܐ ܝܪ̈ܚܐ
    - Week(s)
      * ܫܒܬܐ ܫܒ̈ܬܐ
    - Day(s)
-     * ܝܘܡܬܐ ܝܘ̈ܡܬܐ
+     * ܝܘܡܐ ܝܘܡܢ̈ܐ
    - Hour(s)
      * ܫܥܬ݂ܐ ܫܥ̈ܐ
    - Minute(s)
      * ܩܛܝܢܐ ܩܛܝܢ̈ܬ̣ܐ
    - Second(s)
-     * ܪܦܦܐ ܪܦ̈ܦܐ
+     * ܪܦܦܐ ܪ̈ܦܦܐ
    - Millisecond(s)
      * ܡܝܠܝ ܪܦܦܐ
    - Microsecond(s)
@@ -62,7 +62,7 @@
    - Feet
      * ܐܩܠܐ
    - Inches
-     * ܥܢܟ
+     * ܐܢܟ
    - Parsecs
      * ܦܪܣܚܐ ܟܘܟ݂ܒ݂ܘ݇ܦܢܝܐ
    - Light years
