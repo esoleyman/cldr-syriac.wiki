@@ -20,11 +20,11 @@
    - Second(s)
      * ܪܦܦܐ ܪ̈ܦܦܐ
    - Millisecond(s)
-     * ܡܝܠܝ ܪܦܦܐ
+     * ܡܝܠܝܪܦܦܐ
    - Microsecond(s)
-     * ܡܝܟܪܘ ܪܦܦܐ
+     * ܡܝܟܪܘܪܦܦܐ
    - Nanosecond(s)
-     * ܢܢܘ ܪܦܦܐ
+     * ܢܐܢܘܪܦܦܐ
    - Part of a second
      * ܬܠܝܬ̣ܝܬܐ
 
