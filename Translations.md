@@ -124,15 +124,15 @@
    - Hectoliters
      *
    - Liters
-     *
+     * ܠܝܛܪܐ
    - Deciliters
-     *
+     * ܕܝܣܝܠܝܛܪܐ
    - Centiliters
-     *
+     * ܣܢܬܝܠܝܬܪܐ
    - Milliliters
-     *
+     * ܡܝܠܝܠܝܛܪܐ
    - Metric pints
-     *
+     * 
    - Metric cups
      *
    - Acre-feet
@@ -146,17 +146,17 @@
    - Quarts
      *
    - Pints
-     *
+     * ܦܝܢ̈ܬܐ
    - Cups
-     *
+     * ܟ̈ܣܐ
    - Fluid ounces
      *
    - Imperial fluid ounces
      *
    - Tablespoons
-     *
+     * ܬܪܘܕܐ ܓܘܪܐ
    - Teaspoons
-     *
+     * ܬܪܘܕܐ ܙܥܘܪܐ 
    - Barrels
      *
    - Dessert spoons
