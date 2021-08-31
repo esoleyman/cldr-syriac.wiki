@@ -178,13 +178,13 @@
    - G-force
      *
    - Meters per second squared
-     *
+     *  
    - Kilometers per hour
-     *
+     * ܟܝܠܘܡܝܬܪܐ ܒܫܥܬ݂ܐ
    - Meters per second
-     *
+     * ܡܝܬܪܐ ܒܪܦܦܐ
    - Miles per hour
-     *
+     * ܡܝ̈ܠܐ ܒܫܥܬ݂ܐ
    - Knots
      *
 
@@ -192,13 +192,13 @@
    - Metric tons
      *
    - Kilograms
-     *
+     * ܟܝܠܘܓܪܡ
    - Grams
-     *
+     * ܓܪܡ
    - Milligrams
-     *
+     * ܡܝܠܝܓܪܡ
    - Micrograms
-     *
+     * ܡܝܟܪܘܓܪܡ
    - Tons
      *
    - Stones
@@ -333,17 +333,17 @@
    - East
      * ܡܕܢܚܐ
    - Cardinal direction
-     *
+     * ܦܢܝܬܐ ܫܪܫܢܝܬܐ، ܦܢܝܬܐ ܐܠܨܝܐ
    - Direction
-     * 
+     * ܦܢܝܬܐ
 
 13. Other units
    - Revolutions
-     *
+     * ܚܘܕܪܐ
    - Radians
-     *
+     * ܪܕܝܢ
    - Degrees
-     *
+     * ܕܪܓ݂ܐ
    - Arcminutes
      *
    - Arcseconds
@@ -359,7 +359,7 @@
    - Parts per million
      *
    - Percent
-     *
+     * ܒܡܐܐ
    - Permille
      *
    - Permyriad
