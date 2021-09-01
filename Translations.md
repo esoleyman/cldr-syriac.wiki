@@ -86,7 +86,7 @@
    - Square kilometers
      * ܟܝܠܘܡܝܬܪ̈ܐ ܡܬܒܥ
    - Hectares
-     *
+     * ܗܟܬܪ̈ܐ
    - Square meters
      * ܡܝܬܪ̈ܐ ܡܪܒܥ 
    - Square centimeters
@@ -102,7 +102,7 @@
    - Square inches
      * ܐܢ̈ܟ ܡܪܒܥ، ܐܢ̈ܟܐ ܡܪܒܥ
    - Dunams
-     * 
+     * ܕܘܢ̈ܡܐ
 
 5. Volume
    - Cubic kilometers
@@ -120,9 +120,9 @@
    - Cubic inches
      *
    - Megaliters
-     *
+     * ܡܓܐܠܝܛܪܐ
    - Hectoliters
-     *
+     * ܗܟܬܘܠܝܛܪܐ
    - Liters
      * ܠܝܛܪܐ
    - Deciliters
@@ -132,27 +132,27 @@
    - Milliliters
      * ܡܝܠܝܠܝܛܪܐ
    - Metric pints
-     * 
+     * ܦܝܢ̈ܬܐ ܡܝܬܪܝܐ
    - Metric cups
-     *
+     * ܟ̈ܣܐ ܡܝܬܪܝܐ
    - Acre-feet
-     *
+     * ܐܩܠ̈ܐ-ܐܫܟܪ̈ܬܐ
    - Bushels
-     *
+     * ܣܐܬܐ
    - Gallons
-     *
+     * ܓܠܘܢ̈ܐ
    - Imperial gallons
-     *
+     * ܓܠܘܢ̈ܐ ܐܡܦܪܬܘܪܝܐ
    - Quarts
-     *
+     * ܪܘܒܥ̈ܐ ܓܠܘܢ
    - Pints
      * ܦܝܢ̈ܬܐ
    - Cups
      * ܟ̈ܣܐ
    - Fluid ounces
-     *
+     * ܐܘܢܩܝ̈ܐ ܪܕܘܝܐ
    - Imperial fluid ounces
-     *
+     * ܐܘܢܩܝ̈ܐ ܪܕܘܝܐ ܐܡܦܪܬܘܪܝܐ
    - Tablespoons
      * ܬܪܘܕܐ ܓܘܪܐ
    - Teaspoons
@@ -162,21 +162,21 @@
    - Dessert spoons
      * ܬܪܘܕܐ ܚܠܘܝܐ
    - Imperial dessert spoons
-     *
+     * ܬܪܘܕܐ ܚܠܘܝܐ ܐܡܦܪܬܘܪܝܐ
    - Drops
      * ܛܦ̈ܐ
    - Drams
-     *
+     * 
    - Jiggers
      *
    - Pinches
      *
    - Imperial quarts
-     *
+     * ܪܘܒܥ̈ܐ ܓܠܘܢ ܐܡܦܪܬܘܪܝܐ
 
 6. Speed and acceleration
    - G-force
-     * ܚܝܠܐ ܢܬܘܦܐ، ܚܝܠܐ ܩܠܘܠܐ
+     * ܚܝܠܐ ܢܬܘܦܐ، ܚܝܠܐ ܩܠܘܠܐ؟
    - Meters per second squared
      * ܡܝܬܪܐ ܒܪܦܦܐ ܡܪܒܥ 
    - Kilometers per hour
@@ -190,7 +190,7 @@
 
 7. Mass and weight
    - Metric tons
-     *
+     * ܬܘܢ ܡܝܬܪܝܐ
    - Kilograms
      * ܟܝܠܘܓܪܡ
    - Grams
@@ -200,7 +200,7 @@
    - Micrograms
      * ܡܝܟܪܘܓܪܡ
    - Tons
-     *
+     * ܬܘܢ
    - Stones
      *
    - Pounds
