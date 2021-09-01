@@ -120,17 +120,17 @@
    - Cubic inches
      *
    - Megaliters
-     * ܡܓܐܠܝܛܪܐ
+     * ܡܓܐܠܝܛܪ̈ܐ
    - Hectoliters
-     * ܗܟܬܘܠܝܛܪܐ
+     * ܗܟܬܘܠܝܛܪ̈ܐ
    - Liters
-     * ܠܝܛܪܐ
+     * ܠܝܛܪ̈ܐ
    - Deciliters
-     * ܕܝܣܝܠܝܛܪܐ
+     * ܕܝܣܝܠܝܛܪ̈ܐ
    - Centiliters
-     * ܣܢܬܝܠܝܬܪܐ
+     * ܣܢܬܝܠܝܬܪ̈ܐ
    - Milliliters
-     * ܡܝܠܝܠܝܛܪܐ
+     * ܡܝܠܝܠܝܛܪ̈ܐ
    - Metric pints
      * ܦܝܢ̈ܬܐ ܡܝܬܪܝܐ
    - Metric cups
@@ -138,7 +138,7 @@
    - Acre-feet
      * ܐܩܠ̈ܐ-ܐܫܟܪ̈ܬܐ
    - Bushels
-     * ܣܐܬܐ
+     * ܣܐܬ̈ܐ
    - Gallons
      * ܓܠܘܢ̈ܐ
    - Imperial gallons
@@ -154,23 +154,23 @@
    - Imperial fluid ounces
      * ܐܘܢܩܝ̈ܐ ܪܕܘܝܐ ܐܡܦܪܬܘܪܝܐ
    - Tablespoons
-     * ܬܪܘܕܐ ܓܘܪܐ
+     * ܬܪܘܕ̈ܐ ܓܘܪ̈ܐ
    - Teaspoons
-     * ܬܪܘܕܐ ܙܥܘܪܐ 
+     * ܬܪܘܕ̈ܐ ܙܥܘܪ̈ܐ 
    - Barrels
      * ܩܘܩ̈ܬܐ
    - Dessert spoons
-     * ܬܪܘܕܐ ܚܠܘܝܐ
+     * ܬܪܘܕ̈ܐ ܚܠܘܝ̈ܐ
    - Imperial dessert spoons
-     * ܬܪܘܕܐ ܚܠܘܝܐ ܐܡܦܪܬܘܪܝܐ
+     * ܬܪܘܕ̈ܐ ܚܠܘܝ̈ܐ ܐܡܦܪܬܘܪܝܐ
    - Drops
      * ܛܦ̈ܐ
    - Drams
-     * 
+     * ܕܪܡ̈ܐ ܪܕܘܝ̈ܐ
    - Jiggers
-     *
+     * ܟܘܒ̈ܐ؟
    - Pinches
-     *
+     * ܩܡܟ̰ܐ، ܦܠܐ، ܦܪܟܐ؟
    - Imperial quarts
      * ܪܘܒܥ̈ܐ ܓܠܘܢ ܐܡܦܪܬܘܪܝܐ
 
@@ -186,31 +186,31 @@
    - Miles per hour
      * ܡܝ̈ܠܐ ܒܫܥܬ݂ܐ
    - Knots
-     *
+     * ܩܛܪ̈ܐ
 
 7. Mass and weight
    - Metric tons
      * ܬܘܢ ܡܝܬܪܝܐ
    - Kilograms
-     * ܟܝܠܘܓܪܡ
+     * ܟܝܠܘܓܪܡ̈ܐ
    - Grams
-     * ܓܪܡ
+     * ܓܪܡ̈ܐ
    - Milligrams
-     * ܡܝܠܝܓܪܡ
+     * ܡܝܠܝܓܪܡ̈ܐ
    - Micrograms
-     * ܡܝܟܪܘܓܪܡ
+     * ܡܝܟܪܘܓܪܡ̈ܐ
    - Tons
-     * ܬܘܢ
+     * ܬܘܢ̈ܐ
    - Stones
-     *
+     * 
    - Pounds
-     *
+     * ܡܢܝ̈ܢ
    - Ounces
-     *
+     * ܐܘܢܩܝ̈ܐ
    - Troy ounces
      *
    - Carats
-     *
+     * 
    - Daltons
      *
    - Earth masses
@@ -218,7 +218,7 @@
    - Solar masses
      *
    - Grains
-     *
+     * ܚܛܝܬ݂ܐ
 
 8. Energy and power
    - Kilocalories
@@ -230,7 +230,7 @@
    - Kilojoules
      *
    - Joules
-     *
+     * 
    - Kilowatt-hours
      *
    - Electronvolts
