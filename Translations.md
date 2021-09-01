@@ -120,7 +120,7 @@
    - Cubic inches
      *
    - Megaliters
-     * ܡܓܐܠܝܛܪ̈ܐ
+     * ܡܝܓܐܠܝܛܪ̈ܐ
    - Hectoliters
      * ܗܟܬܘܠܝܛܪ̈ܐ
    - Liters
@@ -246,29 +246,29 @@
    - Kilowatts
      *
    - Watts
-     *
+     * 
    - Milliwatts
      *
    - Horsepower
-     *
+     * ܚܝܠܐ ܣܘܣܝܐ
 
 9. Electrical and frequency
    - Amperes
-     *
+     * ܐܡܦܪ̈ܐ
    - Milliamperes
-     *
+     * ܡܝܠܝܐܡܦܪ̈ܐ
    - Ohms
-     *
+     * ܘܗܡ̈ܐ
    - Volts
-     *
+     * ܒ݂ܘܠܬ
    - Gigahertz
-     *
+     * ܓܝܓܐܗܪܬܙ
    - Megahertz
-     *
+     * ܡܝܓܐܗܪܬܙ
    - Kilohertz
-     *
+     * ܟܝܠܘܗܪܬܙ
    - Hertz
-     *
+     * ܗܪܬܙ
 
 
 10. Weather
