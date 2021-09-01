@@ -84,23 +84,23 @@
 
 4. Area
    - Square kilometers
-     *
+     * ܟܝܠܘܡܝܬܪ̈ܐ ܡܬܒܥ
    - Hectares
      *
    - Square meters
-     *
+     * ܡܝܬܪ̈ܐ ܡܪܒܥ 
    - Square centimeters
-     *
+     * ܣܢܬܝܡܝܬܪ̈ܐ ܡܪܒܥ
    - Square miles
-     *
+     * ܡܝ̈ܠܐ ܡܪܒܥ
    - Acres
      * ܐܫܟܪ̈ܬܐ
    - Square yards
-     *
+     * ܝܪ̈ܕ ܡܪܒܥ، ܥܪ̈ܕܐ ܡܪܒܥ
    - Square feet
-     *
+     * ܐܩܠ̈ܐ ܡܪܒܥ
    - Square inches
-     *
+     * ܐܢ̈ܟ ܡܪܒܥ، ܐܢ̈ܟܐ ܡܪܒܥ
    - Dunams
      * 
 
@@ -158,13 +158,13 @@
    - Teaspoons
      * ܬܪܘܕܐ ܙܥܘܪܐ 
    - Barrels
-     *
+     * ܩܘܩ̈ܬܐ
    - Dessert spoons
-     *
+     * ܬܪܘܕܐ ܚܠܘܝܐ
    - Imperial dessert spoons
      *
    - Drops
-     *
+     * ܛܦ̈ܐ
    - Drams
      *
    - Jiggers
@@ -176,9 +176,9 @@
 
 6. Speed and acceleration
    - G-force
-     *
+     * ܚܝܠܐ ܢܬܘܦܐ، ܚܝܠܐ ܩܠܘܠܐ
    - Meters per second squared
-     *  
+     * ܡܝܬܪܐ ܒܪܦܦܐ ܡܪܒܥ 
    - Kilometers per hour
      * ܟܝܠܘܡܝܬܪܐ ܒܫܥܬ݂ܐ
    - Meters per second
