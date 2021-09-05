@@ -56,7 +56,7 @@
    - Picometer
      * ܦܝܟܘܡܝܬܪܐ
    - Miles
-     * ܡܝ̈ܠܐ
+     * ܡܝܠ̈ܐ
    - Yards
      * ܛܘܚܐ ܐܘ ܝܪܕ
    - Feet
@@ -74,9 +74,9 @@
    - Fathoms
      * ܩܘܡܐ
    - Nautical miles
-     * ܡܝ̈ܠܐ ܝܡܝ̈ܐ 
+     * ܡܝܠ̈ܐ ܝܡܝ̈ܐ 
    - Miles-scandinavian
-     * ܡܝ̈ܠܐ ܣܟܢܕܢܒܝܝ̈ܐ 
+     * ܡܝܠ̈ܐ ܣܟܢܕܢܒܝܝ̈ܐ 
    - Points
      * ܢܘܩܙ̈ܐ
    - Solar radii
@@ -102,23 +102,23 @@
    - Square inches
      * ܐܢ̈ܟ ܡܪܒܥ، ܐܢ̈ܟܐ ܡܪܒܥ
    - Dunams
-     * ܕܘܢ̈ܡܐ
+     * ܕܘܢܡ̈ܐ
 
 5. Volume
    - Cubic kilometers
-     *
+     * ܟܝܠܘܡܝܬܪ̈ܐ 
    - Cubic meters
-     *
+     * ܡܝܬܪ̈ܐ
    - Cubic centimeters
-     *
+     * ܣܢܬܝܡܝܬܪ̈ܐ
    - Cubic miles
-     *
+     * ܡܥܠ̈ܐ
    - Cubic yards
-     *
+     * ܥܪ̈ܕ
    - Cubic feet
-     *
+     * ܐܩܠ̈ܐ
    - Cubic inches
-     *
+     * ܐܢ̈ܟ
    - Megaliters
      * ܡܝܓܐܠܝܛܪ̈ܐ
    - Hectoliters
@@ -184,7 +184,7 @@
    - Meters per second
      * ܡܝܬܪܐ ܒܪܦܦܐ
    - Miles per hour
-     * ܡܝ̈ܠܐ ܒܫܥܬ݂ܐ
+     * ܡܝܠ̈ܐ ܒܫܥܬ݂ܐ
    - Knots
      * ܩܛܪ̈ܐ
 
@@ -218,37 +218,37 @@
    - Solar masses
      *
    - Grains
-     * ܚܛܝܬ݂ܐ
+     * ܚ̈ܛܐ
 
 8. Energy and power
    - Kilocalories
-     *
+     * ܟܝܠܘܟܠܘܪܥ̈ܐ
    - calories
-     *
+     * ܟܠܘܪܝ̈ܐ
    - Calories
-     *
+     * ܟܠܘܪܝ̈ܐ
    - Kilojoules
-     *
+     * ܟܝܠܘܓ̰ܘܠ
    - Joules
-     * 
+     * ܓ̰ܘܠ 
    - Kilowatt-hours
-     *
+     * ܫܥܬ݂ܐ-ܘܐܛ
    - Electronvolts
-     *
+     * ܐܠܝܩܛܪܘܢܒ݂ܘܠܬ 
    - British thermal units
      *
    - US therms
      *
    - Gigawatts
-     *
+     * ܓܝܓܐܘܐܛ
    - Megawatts
-     *
+     * ܡܝܓܐܘܐܛ
    - Kilowatts
-     *
+     * ܟܝܠܘܘܐܛ
    - Watts
-     * 
+     * ܘܐܛ
    - Milliwatts
-     *
+     * ܡܝܠܝܘܐܛ
    - Horsepower
      * ܚܝܠܐ ܣܘܣܝܐ
 
@@ -258,7 +258,7 @@
    - Milliamperes
      * ܡܝܠܝܐܡܦܪ̈ܐ
    - Ohms
-     * ܘܗܡ̈ܐ
+     * ܘܗܡ
    - Volts
      * ܒ݂ܘܠܬ
    - Gigahertz
@@ -273,7 +273,7 @@
 
 10. Weather
    - Millimeters of mercury
-     *
+     * ܥܢܢܐ،‌ ܙܝܘܓܐ، ܓ̰ܘܘܐ 
    - Pounds-force per square inch
      *
    - Inches of mercury
@@ -283,17 +283,17 @@
    - Millibars
      *
    - Atmospheres
-     *
+     * 
    - Pascals
-     *
+     * ܦܣܟܠ
    - Hectopascals
-     *
+     * ܗܟܬܘܦܣܟܠ
    - Kilopascals
-     *
+     * ܟܝܠܘܦܣܟܠ
    - Megapascals
-     *
+     * ܡܝܓܐܦܣܟܠ
    - Degrees Celsius
-     *
+     * ܣܠܣܝܘܣ
    - Degrees Fahrenheit
      *
    - Kelvins
