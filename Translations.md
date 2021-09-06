@@ -275,13 +275,13 @@
    - Millimeters of mercury
      * ܥܢܢܐ،‌ ܙܝܘܓܐ، ܓ̰ܘܘܐ 
    - Pounds-force per square inch
-     *
+     * 
    - Inches of mercury
-     *
+     * 
    - Bars
-     *
+     * ܒܪ
    - Millibars
-     *
+     * ܡܝܠܝܒܪ
    - Atmospheres
      * 
    - Pascals
@@ -293,35 +293,35 @@
    - Megapascals
      * ܡܝܓܐܦܣܟܠ
    - Degrees Celsius
-     * ܣܠܣܝܘܣ
+     * ܣܠܣܝܘܣ؟
    - Degrees Fahrenheit
-     *
+     * ܦܗܪܢܗܥܝܬ؟
    - Kelvins
-     *
+     * ܟܠܒ݂ܢܙ
 
 11. Digital
    - Petabytes
-     *
+     * ܦܥܬܐܒܥܝܬ
    - Terabytes
-     *
+     * ܬܥܪܐܒܥܝܬ
    - Terabits
-     *
+     * ܬܥܪܐܒܬ
    - Gigabytes
-     *
+     * ܓܝܓܐܒܥܝܬ
    - Gigabits
-     *
+     * ܓܝܓܐܒܬ
    - Megabytes
-     *
+     * ܡܝܓܐܒܥܝܬ
    - Megabits
-     *
+     * ܡܝܓܐܒܬ
    - Kilobytes
-     *
+     * ܟܝܠܘܒܥܝܬ
    - Kilobits
-     *
+     * ܟܝܠܘܒܬ
    - Bytes
-     *
+     * ܒܥܝܬ
    - Bits
-     *
+     * ܒܬ
 
 12. Coordinates
    - North
@@ -339,43 +339,43 @@
 
 13. Other units
    - Revolutions
-     * ܚܘܕܪܐ
+     * ܚܘܕܪܐ، ܟܪܘܟ݂ܝܐ؟
    - Radians
      * ܪܕܝܢ
    - Degrees
      * ܕܪܓ݂ܐ
    - Arcminutes
-     *
+     * ܩܛܝܢܐ ܝܬܪܐ
    - Arcseconds
-     *
+     * ܪܦܦܐ ܝܬܪܐ
    - Karats
-     *
+     * ܩܪܛܐ، ܩܪܛ؟
    - Milligrams per deciliter
-     *
+     * ܡܝܠܝܓܪܡ ܒܕܝܣܝܠܝܛܬܪܐ ܇ ܡܓܪܡ/ܕܠܝܛܪܐ
    - Millimoles per liter
-     *
+     * ܡܝܠܝܡܘܠ ܒܠܝܛܪܐ ܇ ܡܡܘܠ/ܠ 
    - Items
-     *
+     * ܡܠܘܐ̈ܐ
    - Parts per million
-     *
-   - Percent
+     * ܡܢܬ݂ܐ ܒܡܠܝܘܢ ܇ ܡܢܬ݂ܐ/ܡܠܝܘܢ
+   - Percent (per hundred)
      * ܒܡܐܐ
-   - Permille
-     *
-   - Permyriad
-     *
+   - Permille (per thousand)
+     * ܒܐܠܦܐ
+   - Permyriad (per ten thousand)
+     * ܒܪܒܘܬܐ
    - Moles
-     *
+     * ܡܘܠ
    - Liter per kilometer
-     *
-   - Liters per 100 kilmeters
-     *
+     * ܠܝܛܬܪܐ ܒܟܝܠܘܡܝܬܪܐ ܇ ܠ/ܟܡ
+   - Liters per 100 kilometers
+     * ܠܝܗܬܪ̈ܐ ܒܡܐܐ ܟܝܠܘܡܝܬܪ̈ܐ ܇ ܠ/100ܟܡ
    - Miles per gallon
-     *
+     * ܡܝܠ̈ܐ ܒܓܠܘܢ ܇ ܡܝܠ̈ܐ/ܓܠܘܢ 
    - Miles per imperial gallon
-     *
+     * ܡܝܠ̈ܐ ܒܓܠܘܢ ܐܡܦܪܬܘܪܝܐ ܇ ܡܝܠ̈ܐ/ܓ ܐܡܦܪܬܘܪܝܐ 
    - Pounds of force
-     *
+     * 
    - Newtons
      *
    - Kilowatt-hours per 100 kilometers
