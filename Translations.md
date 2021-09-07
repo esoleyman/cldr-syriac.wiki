@@ -124,13 +124,13 @@
    - Hectoliters
      * ܗܟܬܘܠܝܛܪ̈ܐ
    - Liters
-     * ܠܝܛܪ̈ܐ
+     * ܠܝܬܪ̈ܐ
    - Deciliters
-     * ܕܝܣܝܠܝܛܪ̈ܐ
+     * ܕܝܣܝܠܝܬܪ̈ܐ
    - Centiliters
      * ܣܢܬܝܠܝܬܪ̈ܐ
    - Milliliters
-     * ܡܝܠܝܠܝܛܪ̈ܐ
+     * ܡܝܠܝܠܝܬܪ̈ܐ
    - Metric pints
      * ܦܝܢ̈ܬܐ ܡܝܬܪܝܐ
    - Metric cups
@@ -210,9 +210,9 @@
    - Troy ounces
      *
    - Carats
-     * 
+     * ܩܪܛܐ، ܩܪܛ؟
    - Daltons
-     *
+     * 
    - Earth masses
      *
    - Solar masses
@@ -293,7 +293,7 @@
    - Megapascals
      * ܡܝܓܐܦܣܟܠ
    - Degrees Celsius
-     * ܣܠܣܝܘܣ؟
+     * ܣܠܣܝܘܣ،‌ ܕܪܓܐ ܡܐܢܝܐ؟
    - Degrees Fahrenheit
      * ܦܗܪܢܗܥܝܬ؟
    - Kelvins
@@ -351,9 +351,9 @@
    - Karats
      * ܩܪܛܐ، ܩܪܛ؟
    - Milligrams per deciliter
-     * ܡܝܠܝܓܪܡ ܒܕܝܣܝܠܝܛܬܪܐ ܇ ܡܓܪܡ/ܕܠܝܛܪܐ
+     * ܡܝܠܝܓܪܡ ܒܕܝܣܝܠܝܬܪܐ ܇ ܡܓܪܡ/ܕܠܝܬܪܐ
    - Millimoles per liter
-     * ܡܝܠܝܡܘܠ ܒܠܝܛܪܐ ܇ ܡܡܘܠ/ܠ 
+     * ܡܝܠܝܡܘܠ ܒܠܝܬܪܐ ܇ ܡܡܘܠ/ܠ 
    - Items
      * ܡܠܘܐ̈ܐ
    - Parts per million
@@ -367,9 +367,9 @@
    - Moles
      * ܡܘܠ
    - Liter per kilometer
-     * ܠܝܛܬܪܐ ܒܟܝܠܘܡܝܬܪܐ ܇ ܠ/ܟܡ
+     * ܠܝܬܪܐ ܒܟܝܠܘܡܝܬܪܐ ܇ ܠ/ܟܡ
    - Liters per 100 kilometers
-     * ܠܝܗܬܪ̈ܐ ܒܡܐܐ ܟܝܠܘܡܝܬܪ̈ܐ ܇ ܠ/100ܟܡ
+     * ܠܝܬܪ̈ܐ ܒܡܐܐ ܟܝܠܘܡܝܬܪ̈ܐ ܇ ܠ/100ܟܡ
    - Miles per gallon
      * ܡܝܠ̈ܐ ܒܓܠܘܢ ܇ ܡܝܠ̈ܐ/ܓܠܘܢ 
    - Miles per imperial gallon
