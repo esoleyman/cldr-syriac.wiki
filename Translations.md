@@ -375,13 +375,13 @@
    - Miles per imperial gallon
      * ܡܝܠ̈ܐ ܒܓܠܘܢ ܐܡܦܪܬܘܪܝܐ ܇ ܡܝܠ̈ܐ/ܓ ܐܡܦܪܬܘܪܝܐ 
    - Pounds of force
-     * 
+     * ܚܝܠܐ ܡܢܝ̈ܢ
    - Newtons
-     *
+     * ܢܝܘܬܢ
    - Kilowatt-hours per 100 kilometers
-     *
+     * ܫܥܬ݂ܐ-ܘܐܛ ܒ100 ܟܝܠܘܡܝܬܪ̈ܐ ܇ ܫܥܬ݂ܐ-ܘܐܛ/100ܟܡ
    - Lux
-     *
+     * 
    - Candela
      *
    - Lumen
