@@ -339,7 +339,7 @@
 
 13. Other units
    - Revolutions
-     * ܚܘܕܪܐ، ܟܪܘܟ݂ܝܐ؟
+     * ܚܘܕܪܐ، ܟܪܘܟ݂ܝܐ،‌ ܗܘܦܟ݂ ܟܘܟ݂ܒ̈ܐ، ܐܪܘܦܐ؟
    - Radians
      * ܪܕܝܢ
    - Degrees
@@ -381,7 +381,7 @@
    - Kilowatt-hours per 100 kilometers
      * ܫܥܬ݂ܐ-ܘܐܛ ܒ100 ܟܝܠܘܡܝܬܪ̈ܐ ܇ ܫܥܬ݂ܐ-ܘܐܛ/100ܟܡ
    - Lux
-     * 
+     * ܠܘܩܣ
    - Candela
      *
    - Lumen
