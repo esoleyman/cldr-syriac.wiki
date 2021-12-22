@@ -84,129 +84,129 @@
 
 4. Area
    - Square kilometers
-     * ܟܝܠܘܡܝܬܪ̈ܐ ܡܬܒܥ
+     * ܟܝܠܘܡܝܬܪܐ ܡܪܒܥܐ
    - Hectares
      * ܗܟܬܪ̈ܐ
    - Square meters
-     * ܡܝܬܪ̈ܐ ܡܪܒܥ 
+     * ܡܝܬܪܐ ܡܪܒܥܐ 
    - Square centimeters
-     * ܣܢܬܝܡܝܬܪ̈ܐ ܡܪܒܥ
+     * ܣܢܬܝܡܝܬܪܐ ܡܪܒܥܐ
    - Square miles
-     * ܡܝ̈ܠܐ ܡܪܒܥ
+     * ܡܝܠܐ ܡܪܒܥܐ
    - Acres
-     * ܐܫܟܪ̈ܬܐ
+     * ܐܫܟܪܬܐ
    - Square yards
-     * ܝܪ̈ܕ ܡܪܒܥ، ܥܪ̈ܕܐ ܡܪܒܥ
+     * ܝܪܕ ܡܪܒܥܐ، ܥܪܕܐ ܡܪܒܥܐ
    - Square feet
-     * ܐܩܠ̈ܐ ܡܪܒܥ
+     * ܐܩܠܐ ܡܪܒܥܐ
    - Square inches
-     * ܐܢ̈ܟ ܡܪܒܥ، ܐܢ̈ܟܐ ܡܪܒܥ
+     * ܐܢܟ ܡܪܒܥܐ، ܐܢܟܐ ܡܪܒܥܐ
    - Dunams
      * ܕܘܢܡ̈ܐ
 
 5. Volume
    - Cubic kilometers
-     * ܟܝܠܘܡܝܬܪ̈ܐ 
+     * ܟܝܠܘܡܝܬܪܐ ܡܩܦܣܐ 
    - Cubic meters
-     * ܡܝܬܪ̈ܐ
+     * ܡܝܬܪܐ ܡܩܦܣܐ
    - Cubic centimeters
-     * ܣܢܬܝܡܝܬܪ̈ܐ
+     * ܣܢܬܝܡܝܬܪܐ ܡܩܦܣܐ
    - Cubic miles
-     * ܡܥܠ̈ܐ
+     * ܡܝܠܐ ܡܩܦܣܐ
    - Cubic yards
-     * ܥܪ̈ܕ
+     * ܥܪܕ ܡܩܦܣܐ
    - Cubic feet
-     * ܐܩܠ̈ܐ
+     * ܐܩܠܐ ܡܩܦܣܐ
    - Cubic inches
-     * ܐܢ̈ܟ
+     * ܐܢܟ ܡܩܦܣܐ
    - Megaliters
-     * ܡܝܓܐܠܝܛܪ̈ܐ
+     * ܡܝܓܐܠܝܛܪܐ
    - Hectoliters
-     * ܗܟܬܘܠܝܛܪ̈ܐ
+     * ܗܟܬܘܠܝܛܪܐ
    - Liters
-     * ܠܝܬܪ̈ܐ
+     * ܠܝܬܪܐ
    - Deciliters
-     * ܕܝܣܝܠܝܬܪ̈ܐ
+     * ܕܝܣܝܠܝܬܪܐ
    - Centiliters
-     * ܣܢܬܝܠܝܬܪ̈ܐ
+     * ܣܢܬܝܠܝܬܪܐ
    - Milliliters
-     * ܡܝܠܝܠܝܬܪ̈ܐ
+     * ܡܝܠܝܠܝܬܪܐ
    - Metric pints
-     * ܦܝܢ̈ܬܐ ܡܝܬܪܝܐ
+     * ܦܝܢܬܐ ܡܝܬܪܝܐ
    - Metric cups
-     * ܟ̈ܣܐ ܡܝܬܪܝܐ
+     * ܟܣܐ ܡܝܬܪܝܐ
    - Acre-feet
-     * ܐܩܠ̈ܐ-ܐܫܟܪ̈ܬܐ
+     * ܐܩܠܐ-ܐܫܟܪܬܐ
    - Bushels
-     * ܣܐܬ̈ܐ
+     * ܣܐܬܐ
    - Gallons
-     * ܓܠܘܢ̈ܐ
+     * ܓܠܘܢܐ
    - Imperial gallons
-     * ܓܠܘܢ̈ܐ ܐܡܦܪܬܘܪܝܐ
+     * ܓܠܘܢܐ ܐܡܦܪܬܘܪܝܐ
    - Quarts
-     * ܪܘܒܥ̈ܐ ܓܠܘܢ
+     * ܪܘܒܥܐ ܓܠܘܢ
    - Pints
-     * ܦܝܢ̈ܬܐ
+     * ܦܝܢܬܐ
    - Cups
-     * ܟ̈ܣܐ
+     * ܟܣܐ
    - Fluid ounces
-     * ܐܘܢܩܝ̈ܐ ܪܕܘܝܐ
+     * ܐܘܢܩܝܐ ܪܕܘܝܐ
    - Imperial fluid ounces
-     * ܐܘܢܩܝ̈ܐ ܪܕܘܝܐ ܐܡܦܪܬܘܪܝܐ
+     * ܐܘܢܩܝܐ ܪܕܘܝܐ ܐܡܦܪܬܘܪܝܐ
    - Tablespoons
-     * ܬܪܘܕ̈ܐ ܓܘܪ̈ܐ
+     * ܬܪܘܕܐ ܓܘܪܐ
    - Teaspoons
-     * ܬܪܘܕ̈ܐ ܙܥܘܪ̈ܐ 
+     * ܬܪܘܕܐ ܙܥܘܪܐ 
    - Barrels
-     * ܩܘܩ̈ܬܐ
+     * ܩܘܩܬܐ
    - Dessert spoons
-     * ܬܪܘܕ̈ܐ ܚܠܘܝ̈ܐ
+     * ܬܪܘܕܐ ܚܠܘܝܐ
    - Imperial dessert spoons
-     * ܬܪܘܕ̈ܐ ܚܠܘܝ̈ܐ ܐܡܦܪܬܘܪܝܐ
+     * ܬܪܘܕܐ ܚܠܘܝܐ ܐܡܦܪܬܘܪܝܐ
    - Drops
-     * ܛܦ̈ܐ
+     * ܛܦܐ
    - Drams
-     * ܕܪܡ̈ܐ ܪܕܘܝ̈ܐ
+     * ܕܪܡܐ ܪܕܘܝܐ
    - Jiggers
-     * ܟܘܒ̈ܐ؟
+     * ܟܘܒܐ؟
    - Pinches
      * ܩܡܟ̰ܐ، ܦܠܐ، ܦܪܟܐ؟
    - Imperial quarts
-     * ܪܘܒܥ̈ܐ ܓܠܘܢ ܐܡܦܪܬܘܪܝܐ
+     * ܪܘܒܥܐ ܓܠܘܢ ܐܡܦܪܬܘܪܝܐ
 
 6. Speed and acceleration
    - G-force
      * ܚܝܠܐ ܢܬܘܦܐ، ܚܝܠܐ ܩܠܘܠܐ؟
    - Meters per second squared
-     * ܡܝܬܪܐ ܒܪܦܦܐ ܡܪܒܥ 
+     * ܡܝܬܪܐ ܒܪܦܦܐ ܡܪܒܥܐ 
    - Kilometers per hour
      * ܟܝܠܘܡܝܬܪܐ ܒܫܥܬ݂ܐ
    - Meters per second
      * ܡܝܬܪܐ ܒܪܦܦܐ
    - Miles per hour
-     * ܡܝܠ̈ܐ ܒܫܥܬ݂ܐ
+     * ܡܝܠܐ ܒܫܥܬ݂ܐ
    - Knots
-     * ܩܛܪ̈ܐ
+     * ܩܛܪܐ
 
 7. Mass and weight
    - Metric tons
      * ܬܘܢ ܡܝܬܪܝܐ
    - Kilograms
-     * ܟܝܠܘܓܪܡ̈ܐ
+     * ܟܝܠܘܓܪܡܐ
    - Grams
-     * ܓܪܡ̈ܐ
+     * ܓܪܡܐ
    - Milligrams
-     * ܡܝܠܝܓܪܡ̈ܐ
+     * ܡܝܠܝܓܪܡܐ
    - Micrograms
-     * ܡܝܟܪܘܓܪܡ̈ܐ
+     * ܡܝܟܪܘܓܪܡܐ
    - Tons
-     * ܬܘܢ̈ܐ
+     * ܬܘܢܐ
    - Stones
      * 
    - Pounds
-     * ܡܢܝ̈ܢ
+     * ܡܢܝܢ
    - Ounces
-     * ܐܘܢܩܝ̈ܐ
+     * ܐܘܢܩܝܐ
    - Troy ounces
      *
    - Carats
@@ -222,11 +222,11 @@
 
 8. Energy and power
    - Kilocalories
-     * ܟܝܠܘܟܠܘܪܥ̈ܐ
+     * ܟܝܠܘܟܠܘܪܥܐ
    - calories
-     * ܟܠܘܪܝ̈ܐ
+     * ܟܠܘܪܝܐ
    - Calories
-     * ܟܠܘܪܝ̈ܐ
+     * ܟܠܘܪܝܐ
    - Kilojoules
      * ܟܝܠܘܓ̰ܘܠ
    - Joules
@@ -254,9 +254,9 @@
 
 9. Electrical and frequency
    - Amperes
-     * ܐܡܦܪ̈ܐ
+     * ܐܡܦܪܐ
    - Milliamperes
-     * ܡܝܠܝܐܡܦܪ̈ܐ
+     * ܡܝܠܝܐܡܦܪܐ
    - Ohms
      * ܘܗܡ
    - Volts
@@ -369,17 +369,17 @@
    - Liter per kilometer
      * ܠܝܬܪܐ ܒܟܝܠܘܡܝܬܪܐ ܇ ܠ/ܟܡ
    - Liters per 100 kilometers
-     * ܠܝܬܪ̈ܐ ܒܡܐܐ ܟܝܠܘܡܝܬܪ̈ܐ ܇ ܠ/100ܟܡ
+     * ܠܝܬܪ̈ܐ ܒܡܐܐ ܟܝܠܘܡܝܬܪܐ ܇ ܠ/100ܟܡ
    - Miles per gallon
-     * ܡܝܠ̈ܐ ܒܓܠܘܢ ܇ ܡܝܠ̈ܐ/ܓܠܘܢ 
+     * ܡܝܠܐ ܒܓܠܘܢ ܇ ܡܝܠܐ/ܓܠܘܢ 
    - Miles per imperial gallon
-     * ܡܝܠ̈ܐ ܒܓܠܘܢ ܐܡܦܪܬܘܪܝܐ ܇ ܡܝܠ̈ܐ/ܓ ܐܡܦܪܬܘܪܝܐ 
+     * ܡܝܠܐ ܒܓܠܘܢ ܐܡܦܪܬܘܪܝܐ ܇ ܡܝܠܐ/ܓ ܐܡܦܪܬܘܪܝܐ 
    - Pounds of force
-     * ܚܝܠܐ ܡܢܝ̈ܢ
+     * ܚܝܠܐ ܡܢܝܢ
    - Newtons
      * ܢܝܘܬܢ
    - Kilowatt-hours per 100 kilometers
-     * ܫܥܬ݂ܐ-ܘܐܛ ܒ100 ܟܝܠܘܡܝܬܪ̈ܐ ܇ ܫܥܬ݂ܐ-ܘܐܛ/100ܟܡ
+     * ܫܥܬ݂ܐ-ܘܐܛ ܒ100 ܟܝܠܘܡܝܬܪܐ ܇ ܫܥܬ݂ܐ-ܘܐܛ/100ܟܡ
    - Lux
      * ܠܘܩܣ
    - Candela
