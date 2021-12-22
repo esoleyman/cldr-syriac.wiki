@@ -56,7 +56,7 @@
    - Picometer
      * ܦܝܟܘܡܝܬܪܐ
    - Miles
-     * ܡܝܠ̈ܐ
+     * ܡܝܠܐ
    - Yards
      * ܛܘܚܐ ܐܘ ܝܪܕ
    - Feet
@@ -86,7 +86,7 @@
    - Square kilometers
      * ܟܝܠܘܡܝܬܪܐ ܡܪܒܥܐ
    - Hectares
-     * ܗܟܬܪ̈ܐ
+     * ܗܟܬܪܐ
    - Square meters
      * ܡܝܬܪܐ ܡܪܒܥܐ 
    - Square centimeters
@@ -102,7 +102,7 @@
    - Square inches
      * ܐܢܟ ܡܪܒܥܐ، ܐܢܟܐ ܡܪܒܥܐ
    - Dunams
-     * ܕܘܢܡ̈ܐ
+     * ܕܘܢܡܐ
 
 5. Volume
    - Cubic kilometers
