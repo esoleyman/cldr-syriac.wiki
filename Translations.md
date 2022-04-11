@@ -383,15 +383,15 @@
    - Lux
      * ܠܘܩܣ
    - Candela
-     *
+     * ܟܢܕܠܐ
    - Lumen
-     *
+     * ܠܘܡܝܢ
    - Solar luminosities
      *
    - Pound-force-feet
-     *
+     * ܡܢܝܢ-ܚܝܠܐ-ܐܠܩܐ
    - Newton-meters
-     *
+     * ܢܝܘܬܢ-ܡܝܬܪܐ
 14. Compound units
    - 
      *
