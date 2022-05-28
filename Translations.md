@@ -58,7 +58,7 @@
    - Miles
      * ܡܝܠܐ
    - Yards
-     * ܛܘܚܐ ܐܘ ܝܪܕ
+     * ܝܪܕܐ
    - Feet
      * ܐܩܠܐ
    - Inches
@@ -96,7 +96,7 @@
    - Acres
      * ܐܫܟܪܬܐ
    - Square yards
-     * ܝܪܕ ܡܪܒܥܐ، ܥܪܕܐ ܡܪܒܥܐ
+     * ܝܪܕܐ ܡܪܒܥܐ
    - Square feet
      * ܐܩܠܐ ܡܪܒܥܐ
    - Square inches
@@ -114,7 +114,7 @@
    - Cubic miles
      * ܡܝܠܐ ܡܩܦܣܐ
    - Cubic yards
-     * ܥܪܕ ܡܩܦܣܐ
+     * ܝܪܕܐ ܡܩܦܣܐ
    - Cubic feet
      * ܐܩܠܐ ܡܩܦܣܐ
    - Cubic inches
