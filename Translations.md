@@ -94,7 +94,7 @@
    - Square miles
      * ܡܝܠܐ ܡܪܒܥܐ
    - Acres
-     * ܐܫܟܪܬܐ
+     * ܐܫܟܪܬܐ، ܦܕܢܐ
    - Square yards
      * ܝܪܕܐ ܡܪܒܥܐ
    - Square feet
