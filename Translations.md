@@ -86,7 +86,7 @@
    - Square kilometers
      * ܟܝܠܘܡܝܬܪܐ ܡܪܒܥܐ
    - Hectares
-     * ܗܟܬܪܐ
+     * ܗܟܬܪ
    - Square meters
      * ܡܝܬܪܐ ܡܪܒܥܐ 
    - Square centimeters
