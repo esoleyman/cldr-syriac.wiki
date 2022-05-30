@@ -154,7 +154,7 @@
    - Imperial fluid ounces
      * ܐܘܢܩܝܐ ܪܕܘܝܐ ܐܡܦܪܬܘܪܝܐ
    - Tablespoons
-     * ܬܪܘܕܐ ܓܘܪܐ
+     * ܬܪܘܕܐ ܪܒܐ
    - Teaspoons
      * ܬܪܘܕܐ ܙܥܘܪܐ 
    - Barrels
@@ -164,7 +164,7 @@
    - Imperial dessert spoons
      * ܬܪܘܕܐ ܚܠܘܝܐ ܐܡܦܪܬܘܪܝܐ
    - Drops
-     * ܛܦܐ
+     * ܛܘܦܬܐ
    - Drams
      * ܕܪܡܐ ܪܕܘܝܐ
    - Jiggers
