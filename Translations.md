@@ -138,7 +138,7 @@
    - Acre-feet
      * ܐܩܠܐ-ܐܫܟܪܬܐ، ܐܩܠܐ-ܦܕܢܐ
    - Bushels
-     * ܣܐܬܐ
+     * ܣܐܬܐ، ܒܘܫܠ
    - Gallons
      * ܓܠܘܢܐ
    - Imperial gallons
