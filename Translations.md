@@ -136,7 +136,7 @@
    - Metric cups
      * ܟܣܐ ܡܝܬܪܝܐ
    - Acre-feet
-     * ܐܩܠܐ-ܐܫܟܪܬܐ
+     * ܐܩܠܐ-ܐܫܟܪܬܐ، ܐܩܠܐ-ܦܕܢܐ
    - Bushels
      * ܣܐܬܐ
    - Gallons
