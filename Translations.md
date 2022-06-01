@@ -222,7 +222,7 @@
 
 8. Energy and power
    - Kilocalories
-     * ܟܝܠܘܟܠܘܪܥܐ
+     * ܟܝܠܘܟܠܘܪܝܐ
    - calories
      * ܟܠܘܪܝܐ
    - Calories
